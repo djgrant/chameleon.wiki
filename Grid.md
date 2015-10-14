@@ -130,5 +130,5 @@ By default the classes mixin will only write the base class to the stylesheet. D
 
 <div class="text-muted">
   <span class="strong leaded-small">Files:</span>
-  <code><a href="https://github.com/djgrant/chameleon/blob/master/stylesheets/objects/_grid.sass" target="_blank">partials/base/objects/_grid.sass</a></code>
+  <code><a href="https://github.com/djgrant/chameleon/blob/master/assets/stylesheets/objects/_grid.sass" target="_blank">partials/base/objects/_grid.sass</a></code>
 </div>
