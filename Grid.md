@@ -1,6 +1,6 @@
 #### Containers
 
-```
+```css
 <div class="container">1000px container</div>
 <div class="container-medium">700px container</div>
 <div class="container-small">500px container</div>
@@ -9,7 +9,7 @@
 
 #### A basic grid
 
-```
+```css
 <div class="row">
   <div class="col-1-2"></div>
   <div class="col-1-2"></div>
@@ -20,7 +20,7 @@
 
 You must not combine col- and row in one element.
 
-```
+```css
 <div class="row">
   <div class="col-1-2">
     <div class="row">
@@ -36,7 +36,7 @@ You must not combine col- and row in one element.
 
 #### Reverse column order
 
-```
+```css
 <div class="row cols-reversed">
   <div class="col-1-4"></div>
   <div class="col-3-4"></div>
@@ -45,7 +45,7 @@ You must not combine col- and row in one element.
 
 #### Column spacing (gutter)
 
-```
+```css
 <div class="row cols-spaced">
   <div class="col-1-4"></div>
   <div class="col-3-4"></div>
@@ -54,7 +54,7 @@ You must not combine col- and row in one element.
 
 #### Row spacing (baseline gutter)
 
-```
+```css
 <div class="rows-spaced">
   <div class="row"></div>
   <div class="row"></div>
@@ -65,7 +65,7 @@ You must not combine col- and row in one element.
 
 Indicate for what devices the grid stacks.
 
-```
+```css
 <div class="row cols-to-rows-on-mobile">
   <div class="col-1-4"></div>
   <div class="col-1-2"></div>
@@ -75,7 +75,7 @@ Indicate for what devices the grid stacks.
 
 When the columns turn into rows they are also targeted by the `rows-spaced` class so you can have a vertical gutter between columns and a baseline gutter when the cols become rows.
 
-```
+```css
 <div class="row cols-spaced-big cols-to-rows-on-mobile rows-spaced-small">
   <div class="col-1-4"></div>
   <div class="col-1-2"></div>
@@ -85,7 +85,7 @@ When the columns turn into rows they are also targeted by the `rows-spaced` clas
 
 And for extreme control you can adjust the amount of spacing on certain devices.
 
-```
+```css
 <div class="row cols-spaced cols-spaced-big-on-desktop-up cols-to-rows-on-tablet-down rows-spaced-on-tablet rows-spaced-small-on-fablet-down">
   <div class="col-1-4"></div>
   <div class="col-1-2"></div>
@@ -100,11 +100,11 @@ Although that would be a bit crazy.
 
 To keep the stylesheet lightweight only write out the classes you need in your project. Adjust the list of devices in the second argument of the class mixin to reverse cols on certain devices:
 
-```
+```css
 +classes("cols-reversed", $on: (base, fablet-down, tablet-up))
 ```
 
-```
+```css
 <div class="row cols-reversed-on-fablet-down">
   <div class="col-1-3"></div>
   <div class="col-2-3"></div>
