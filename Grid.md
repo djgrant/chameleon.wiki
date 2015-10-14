@@ -1,5 +1,3 @@
-# Grid
-
 This section is based on [https://github.com/djgrant/chameleon](https://github.com/djgrant/chameleon).
 
 #### Containers
