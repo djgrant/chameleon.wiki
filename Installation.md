@@ -9,7 +9,7 @@ npm install chameleon-sass
 In your main Sass stylesheet:
 
 ```scss
-@import "chameleon"
+@import "chameleon";
 ```
 
 This assumes you are using a tool like [this](https://github.com/Lostmyname/lmn-gulp-tasks/blob/master/lib/sass-npm-importer.js) to resolve the paths to npm packages. If you're not then you can always use the full path:
@@ -37,7 +37,7 @@ require 'chameleon-sass'
 Add to your main Sass stylesheet:
 
 ```scss
-@import "chameleon"
+@import "chameleon";
 ```
 
 ### Rails asset pipeline
