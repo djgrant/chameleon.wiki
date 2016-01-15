@@ -18,7 +18,8 @@ Let's get started by adding some building blocks of a responsive grid:
 @include classes("rows-spaced", $on: "base");
 @include classes("cols-spaced", $on: "base");
 
-// You'll need to adjust this to work with your typeset if you're not minfiying your HTML
+// If you're not minfiying HTML
+// Adjust this to work with your typeset
 .row {
   letter-spacing: -0.3em
 }
