@@ -1,12 +1,3 @@
-#### Containers
-
-```html
-<div class="container">1000px container</div>
-<div class="container-medium">700px container</div>
-<div class="container-small">500px container</div>
-<div class="container-tiny">250px container</div>
-```
-
 #### A basic grid
 
 ```html
