@@ -6,8 +6,8 @@ Let's get started by adding some building blocks of a responsive grid:
 @import "chameleon";
 
 @include defaults();
-@include row-defaults("row");
-@include col-defaults("col");
+@include row-defaults();
+@include col-defaults();
 
 @include classes("cols-spaced", $on: ("base" "fablet-up" "tablet-up" "desktop-up"));
 @include classes("cols-to-rows", $on: ("base" "mobile" "fablet-down" "tablet-down"));
