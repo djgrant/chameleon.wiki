@@ -1,3 +1,5 @@
+### Contents
+
 - [Usage](#usage)
 - [Visibility](#visibility)
 - [Box model](#box-model)
@@ -5,7 +7,7 @@
 
 ### Usage
 
-Chameleon comes with a number of useful layout helpers. These can be generated as actual CSS using the `classes` mixin.
+Chameleon comes with a number of useful helpers. These can be generated as actual CSS using the `classes` mixin.
 
 ```scss
 @include classes("hidden");
