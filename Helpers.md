@@ -1,3 +1,8 @@
+- [Usage](#usage)
+- [Visibility](#visibility)
+- [Box model](#box-model)
+- [Position](#position)
+
 ### Usage
 
 Chameleon comes with a number of useful layout helpers. These can be generated as actual CSS using the `classes` mixin.
